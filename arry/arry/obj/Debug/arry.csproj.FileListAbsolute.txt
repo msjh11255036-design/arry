@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.Form1.resources
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.Properties.Resources.resources
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.csproj.GenerateResource.cache
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\arry\arry\bin\Debug\arry.exe.config
+C:\Users\user\Desktop\arry\arry\bin\Debug\arry.exe
+C:\Users\user\Desktop\arry\arry\bin\Debug\arry.pdb
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.exe
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.pdb
+C:\Users\user\Desktop\arry\arry\obj\Debug\arry.exe.config
